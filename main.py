@@ -7,6 +7,9 @@ import os
 # avoidance, and Wednesday's discovery that the estimate
 # was the only finished part. Honest enough to disarm,
 # specific enough to be funny.
+# Revision: tightened after a first read -- "learning"
+# instead of "discovering", so Wednesday lands faster
+# and the boss hears the confession before the punchline.
 LINE = (
     "Sorry \u2014 I spent Monday estimating it, Tuesday avoiding it, "
     "and Wednesday learning the estimate was the only part "
